@@ -74,3 +74,4 @@ Arturia Software Center 2.9.1 generates an offline request file that you transfe
 Arturia, V Collection, Analog Lab, and the instrument names referenced here are trademarks of Arturia SAS. Windows is a trademark of Microsoft Corporation. This page describes release information for the official Arturia product and is not affiliated with or endorsed by Arturia.
 
 <!-- m:89e076f36d -->
+
